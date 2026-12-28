@@ -1,6 +1,6 @@
 # Greenwashing Score: Indonesian Mining Firms (2020-2024)
 
-Kode replikasi untuk artikel "[JUDUL ARTIKEL]" (arXiv: [LINK ARXIV]).
+Kode replikasi untuk artikel "Narrative versus Reality: A Text-Mining Greenwashing Analysis of Mining Firms on the Indonesia Stock Exchange".
 
 Studi ini mengukur Greenwashing Score (GW_Score) perusahaan tambang yang terdaftar di
 Bursa Efek Indonesia sebagai selisih absolut antara skor narasi laporan keberlanjutan
@@ -48,17 +48,4 @@ Jalankan dari root repo (folder yang berisi `R/` dan `data/`), misalnya dengan m
 | Leksikon InSet | `data/lexicon/` | Unduh dari https://github.com/fajri91/InSet |
 | Peringkat PROPER | `data/proper/` | Sumber: publikasi KLHK |
 | Kata aspirasional tervalidasi | `data/kata_aspirasional_tervalidasi.csv` | Disertakan |
-| Data panel lengkap | `data/data_panel_lengkap.csv` | [isi sesuai keputusanmu: disertakan / tersedia atas permintaan] |
-
-## Sitasi
-
-Jika menggunakan kode ini, silakan sitasi artikel dan repo ini:
-
-```
-[Nama], [Tahun]. [Judul]. arXiv:[ID]. Kode: https://github.com/[USERNAME]/[REPO]
-(v1.0.0, DOI: [10.5281/zenodo.XXXXXXX])
-```
-
-## Lisensi
-
-[Pilih lisensi, misalnya MIT untuk kode]
+| Data panel lengkap | `data/data_panel_lengkap.csv` | Tersedia atas permintaan |
