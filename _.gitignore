@@ -1,0 +1,15 @@
+# Output yang dibuat ulang oleh script
+output/
+
+# Laporan PDF (hak cipta perusahaan, jangan diunggah)
+data/reports/
+
+# RStudio & R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Sistem
+.DS_Store
+Thumbs.db
